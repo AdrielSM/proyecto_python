@@ -1,1 +1,4 @@
-print("Hola soy AdrielO")
+print("Hola Mundo")
+
+for numero in range(2, 11, 2):
+    print(numero)
